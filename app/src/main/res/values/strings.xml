@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Q4bottom</string>
+    <string name="tab_list_view">List View</string>
+    <string name="tab_grid_view">Grid View</string>
+    <string name="tab_recycler_view">RecyclerView</string>
+    <string name="country_flag_emoji">Flag %1$s</string>
+    <string name="country_name">Name: %1$s</string>
+    <string name="country_capital">Capital: %1$s</string>
+    <string name="country_population">Population: %1$s</string>
+    <string name="country_continent">Continent: %1$s</string>
+    <string name="toast_list_details">%1$s\nCapital: %2$s\nPopulation: %3$s</string>
+    <string name="toast_grid_details">%1$s %2$s\nCapital: %3$s</string>
+    <string name="toast_recycler_details">%1$s\nCapital: %2$s\nContinent: %3$s</string>
+</resources>
